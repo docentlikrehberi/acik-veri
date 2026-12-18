@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "id": "tablo10-saglik",
+  "baslik": "Tablo 10 — Sağlık Bilimleri Temel Alanı",
+  "donem": "2026 Ekim",
+  "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+  "dogrulamaTarihi": "2026-11-19",
+  "uretimKaynagi": "engine",
+  "not": "Ön bilgi: bu veri puan motorunun tablo yapılandırmasından üretilmiştir. Resmî hesap DBS üzerinden yapılır; bu veri bilgilendirme amaçlıdır.",
+  "alanlar": {
+    "maddeler": {
+      "madde": "Tablodaki madde numarası.",
+      "baslik": "Maddenin başlığı.",
+      "asgariPuan": "Maddeden alınması gereken asgari puan; koşul yoksa null.",
+      "asgariKosul": "Asgari koşulun metin özeti; koşul yoksa null.",
+      "ustSinir": "Maddenin toplam üst sınırı (puan); sınır yoksa null.",
+      "ustSinirMetni": "Üst sınırların metin özeti (grup sınırları dahil); sınır yoksa null.",
+      "grupSinirlari": "Maddedeki alt grupların üst sınırları (aciklama, ustSinir)."
+    },
+    "bentler": {
+      "madde": "Bentin bağlı olduğu madde numarası.",
+      "bent": "Bentin tablo içi kararlı anahtarı.",
+      "aciklama": "Bentin açıklaması.",
+      "puan": "Bent başına puan; resmî metinden okunamadıysa null.",
+      "puanMetni": "Puanın metin karşılığı (\"30 puan\" ya da \"değişken\").",
+      "ustSinir": "Bentin bağlı olduğu maddenin toplam üst sınırı; sınır yoksa null.",
+      "donem": "Tablonun dönemi."
+    }
+  },
+  "maddeler": [
+    {
+      "madde": 1,
+      "baslik": "Uluslararası makale (tezden üretilmemiş)",
+      "asgariPuan": 40,
+      "asgariKosul": "En az 40 puan (doktora/uzmanlık sonrası çalışmalardan); Doktora/uzmanlık sonrası, (a) kapsamında başlıca yazar olunan en az 3 makale",
+      "ustSinir": null,
+      "ustSinirMetni": null,
+      "grupSinirlari": []
+    },
+    {
+      "madde": 2,
+      "baslik": "Ulusal makale (tezden üretilmemiş)",
+      "asgariPuan": null,
+      "asgariKosul": "Doktora/uzmanlık sonrası en az 3 yayın; Bu yayınlardan en az 2’si (a) kapsamında (TR Dizin); En az 2 yayında başlıca yazar olmak; İkame: yabancı uyruklu / yurt dışı doçentlik denkliği adayları TR Dizin koşulunu sağlayamazsa aynı sayıda yayını Madde 1 (a, b, c) kapsamında yapmış olmalıdır",
+      "ustSinir": null,
+      "ustSinirMetni": null,
+      "grupSinirlari": []
+    },
+    {
+      "madde": 3,
+      "baslik": "Tezden üretilmiş yayınlar",
+      "asgariPuan": null,
+      "asgariKosul": "Tezden üretilmiş en az 1 yayın (a–h kapsamında) (istisna: ÜAK 2026 Ekim S.S.S. Soru 59: Aralık 2016 öncesinde doktora/uzmanlık unvanı alanlar için lisansüstü tezlerden üretilmiş yayın şartı zorunlu değildir.)",
+      "ustSinir": 20,
+      "ustSinirMetni": "20 puan; Diğer kitap ve kitap bölümü (g+h) toplamı: en çok 5 puan",
+      "grupSinirlari": [
+        {
+          "aciklama": "Diğer kitap ve kitap bölümü (g+h) toplamı",
+          "ustSinir": 5
+        }
+      ]
+    },
+    {
+      "madde": 4,
+      "baslik": "Kitap (tezden üretilmemiş)",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 20,
+      "ustSinirMetni": "20 puan; Diğer kitap ve bölüm (c+d) toplamı: en çok 5 puan",
+      "grupSinirlari": [
+        {
+          "aciklama": "Diğer kitap ve bölüm (c+d) toplamı",
+          "ustSinir": 5
+        }
+      ]
+    },
+    {
+      "madde": 5,
+      "baslik": "Atıf",
+      "asgariPuan": 5,
+      "asgariKosul": "En az 5 puan (doktora/uzmanlık sonrası çalışmalardan)",
+      "ustSinir": 10,
+      "ustSinirMetni": "10 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 6,
+      "baslik": "Tez danışmanlığı",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 10,
+      "ustSinirMetni": "10 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 7,
+      "baslik": "Proje",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 20,
+      "ustSinirMetni": "20 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 8,
+      "baslik": "Bilimsel toplantı (tezden üretilmemiş)",
+      "asgariPuan": 5,
+      "asgariKosul": "En az 5 puan (doktora/uzmanlık sonrası çalışmalardan)",
+      "ustSinir": 10,
+      "ustSinirMetni": "10 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 9,
+      "baslik": "Eğitim-öğretim (doktora/uzmanlık sonrası)",
+      "asgariPuan": 2,
+      "asgariKosul": "En az 2 puan (doktora/uzmanlık sonrası çalışmalardan); İstisna: Doktora sonrası en az iki yıl kadrolu öğretim elemanı olarak çalışmış",
+      "ustSinir": 6,
+      "ustSinirMetni": "6 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 10,
+      "baslik": "Patent",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": null,
+      "ustSinirMetni": null,
+      "grupSinirlari": []
+    },
+    {
+      "madde": 11,
+      "baslik": "Ödül",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 25,
+      "ustSinirMetni": "25 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 12,
+      "baslik": "Editörlük",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 4,
+      "ustSinirMetni": "4 puan",
+      "grupSinirlari": []
+    },
+    {
+      "madde": 13,
+      "baslik": "Diğer",
+      "asgariPuan": null,
+      "asgariKosul": null,
+      "ustSinir": 10,
+      "ustSinirMetni": "10 puan",
+      "grupSinirlari": []
+    }
+  ],
+  "bentler": [
+    {
+      "madde": 1,
+      "bent": "1a-q1",
+      "aciklama": "SCIE/SSCI — Q1 dergide makale",
+      "puan": 30,
+      "puanMetni": "30 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1a-q2",
+      "aciklama": "SCIE/SSCI — Q2 dergide makale",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1a-q3",
+      "aciklama": "SCIE/SSCI — Q3 dergide makale",
+      "puan": 15,
+      "puanMetni": "15 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1a-q4",
+      "aciklama": "SCIE/SSCI — Q4 dergide makale",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1b",
+      "aciklama": "AHCI kapsamındaki dergide makale",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1c",
+      "aciklama": "ESCI veya Scopus kapsamındaki dergide makale",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1d",
+      "aciklama": "Diğer uluslararası indekslerde taranan dergide makale",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1e",
+      "aciklama": "a–d kapsamındaki dergide editöre mektup, araştırma notu, özet veya kitap eleştirisi",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 1,
+      "bent": "1f",
+      "aciklama": "(a) kapsamındaki dergide olgu sunumu",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 2,
+      "bent": "2a",
+      "aciklama": "TR Dizin kapsamındaki dergide makale",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 2,
+      "bent": "2b",
+      "aciklama": "Diğer hakemli dergide makale",
+      "puan": 4,
+      "puanMetni": "4 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 2,
+      "bent": "2c",
+      "aciklama": "Hakemli dergide editöre mektup, araştırma notu, özet veya kitap eleştirisi",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3a",
+      "aciklama": "SCIE/SSCI/AHCI kapsamındaki dergide makale",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3b",
+      "aciklama": "ESCI/Scopus kapsamındaki dergide makale",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3c",
+      "aciklama": "Diğer uluslararası indekslerde taranan dergide makale",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3d",
+      "aciklama": "TR Dizin kapsamındaki dergide makale",
+      "puan": 8,
+      "puanMetni": "8 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3e",
+      "aciklama": "BKCI kapsamındaki kitap",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3f",
+      "aciklama": "BKCI kapsamındaki kitapta bölüm",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3g",
+      "aciklama": "Diğer kitap",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3h",
+      "aciklama": "Diğer kitapta bölüm",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3i-cpci",
+      "aciklama": "CPCI kapsamındaki uluslararası bilimsel toplantı bildirisi",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 3,
+      "bent": "3i-diger",
+      "aciklama": "Diğer bilimsel toplantı bildirisi (düzenleme komitesinde resmî olarak görevlendirilmiş akademisyen temsilcisi bulunması zorunlu)",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 4,
+      "bent": "4a",
+      "aciklama": "BKCI kapsamındaki kitap",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 4,
+      "bent": "4b",
+      "aciklama": "BKCI kapsamındaki kitapta bölüm",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 4,
+      "bent": "4c",
+      "aciklama": "Diğer kitap",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 4,
+      "bent": "4d",
+      "aciklama": "Diğer kitapta bölüm",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 5,
+      "bent": "5a",
+      "aciklama": "SCIE/SSCI/AHCI/ESCI/Scopus kapsamındaki eserde atıf (atıf yapan eser başına)",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 5,
+      "bent": "5b",
+      "aciklama": "BKCI kapsamındaki kitapta atıf (atıf yapan eser başına)",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 5,
+      "bent": "5c",
+      "aciklama": "TR Dizin kapsamındaki dergide atıf (atıf yapan eser başına)",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 5,
+      "bent": "5d",
+      "aciklama": "Diğer atıf (atıf yapan eser başına)",
+      "puan": 1,
+      "puanMetni": "1 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 6,
+      "bent": "6a",
+      "aciklama": "Tamamlanan doktora tezi danışmanlığı",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 6,
+      "bent": "6b",
+      "aciklama": "Tamamlanan yüksek lisans tezi danışmanlığı",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7a-yurutucu",
+      "aciklama": "Tamamlanmış AB Çerçeve / TÜBİTAK projesi — koordinatör/yürütücü (öğrenci projesi hariç)",
+      "puan": 15,
+      "puanMetni": "15 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7a-arastirmaci",
+      "aciklama": "Tamamlanmış AB Çerçeve / TÜBİTAK projesi — araştırmacı (öğrenci projesi hariç)",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7a-danisman",
+      "aciklama": "Tamamlanmış AB Çerçeve / TÜBİTAK projesi — danışman (öğrenci projesi hariç)",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7b",
+      "aciklama": "Tamamlanmış uluslararası destekli proje (derleme ve rapor hazırlama hariç)",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7c",
+      "aciklama": "Üniversite dışı kamu/özel kuruluş destekli Ar-Ge projesi",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 7,
+      "bent": "7d",
+      "aciklama": "Üniversite BAP projesi — yürütücü (tez ve uzmanlık projeleri hariç)",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 20,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 8,
+      "bent": "8a",
+      "aciklama": "CPCI kapsamındaki uluslararası bilimsel toplantıda sunulan bildiri",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 8,
+      "bent": "8b",
+      "aciklama": "Diğer uluslararası/ulusal bilimsel toplantıda sunulan bildiri (düzenleme komitesinde resmî olarak görevlendirilmiş akademisyen temsilcisi bulunması zorunlu)",
+      "puan": 3,
+      "puanMetni": "3 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 9,
+      "bent": "9a",
+      "aciklama": "Dört farklı yarıyılda ders verme (her tamamlanan set için)",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 6,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 9,
+      "bent": "9b",
+      "aciklama": "İki farklı yılda ders verme — yıllık programlarda (her tamamlanan set için)",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 6,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 10,
+      "bent": "10a",
+      "aciklama": "Tescil edilmiş uluslararası patent",
+      "puan": 20,
+      "puanMetni": "20 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 10,
+      "bent": "10b",
+      "aciklama": "Tescil edilmiş ulusal patent",
+      "puan": 10,
+      "puanMetni": "10 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 10,
+      "bent": "10c",
+      "aciklama": "Tescil edilmiş faydalı model",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 10,
+      "bent": "10d",
+      "aciklama": "Kişisel patent başvurusu",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": null,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-yok-doktora",
+      "aciklama": "YÖK Yılın Doktora Tezi ödülü",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-yok-ustun",
+      "aciklama": "YÖK Üstün Başarı ödülü",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-tubitak-bilim",
+      "aciklama": "TÜBİTAK Bilim ödülü",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-tubitak-tesvik",
+      "aciklama": "TÜBİTAK Teşvik ödülü (UBYT ödülü hariç)",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-tuba-gebip",
+      "aciklama": "TÜBA GEBİP ödülü",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 11,
+      "bent": "11-tuba-tesep",
+      "aciklama": "TÜBA TESEP ödülü",
+      "puan": 25,
+      "puanMetni": "25 puan",
+      "ustSinir": 25,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 12,
+      "bent": "12a",
+      "aciklama": "SCIE/SSCI/AHCI/ESCI/Scopus kapsamındaki dergide editörlük",
+      "puan": 2,
+      "puanMetni": "2 puan",
+      "ustSinir": 4,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 12,
+      "bent": "12b",
+      "aciklama": "BKCI/Scopus kapsamındaki kitapta editörlük",
+      "puan": 1,
+      "puanMetni": "1 puan",
+      "ustSinir": 4,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 12,
+      "bent": "12c",
+      "aciklama": "TR Dizin kapsamındaki dergide editörlük",
+      "puan": 1,
+      "puanMetni": "1 puan",
+      "ustSinir": 4,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 13,
+      "bent": "13a",
+      "aciklama": "Web of Science h-indeksi en az 5",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    },
+    {
+      "madde": 13,
+      "bent": "13b",
+      "aciklama": "İlk 300 üniversitede (ARWU, CWTS Leiden, QS, THE, URAP) kesintisiz en az 6 ay yurt dışı araştırma/öğretim",
+      "puan": 5,
+      "puanMetni": "5 puan",
+      "ustSinir": 10,
+      "donem": "2026 Ekim"
+    }
+  ]
+}

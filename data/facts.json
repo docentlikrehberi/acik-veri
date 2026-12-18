@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "tablo10-saglik",
+  "uretimKaynagi": "engine+periods",
+  "not": "Her olgu puan motorunun tablo yapılandırmasından ve dönem kayıtlarından üretilmiştir. Resmî hesap DBS üzerinden yapılır; bu veri bilgilendirme amaçlıdır.",
+  "olgular": [
+    {
+      "id": "toplam-puan-esigi",
+      "cumle": "Doçentlik başvurusu için toplam puan en az 100 olmalıdır (2026 Ekim dönemi, Tablo 10).",
+      "deger": 100,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/100-puan-ve-90-puan-kurali"
+    },
+    {
+      "id": "doktora-sonrasi-esigi",
+      "cumle": "Toplam puanın en az 90 puanı doktora/uzmanlık sonrası çalışmalardan olmalıdır; Madde 3 puanları bu hesaba girmez (2026 Ekim dönemi).",
+      "deger": 90,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/100-puan-ve-90-puan-kurali"
+    },
+    {
+      "id": "gereksinim-m1-baslica-3",
+      "cumle": "Madde 1: doktora/uzmanlık sonrası, (a) kapsamında başlıca yazar olunan en az 3 makale (en az 3 adet; 2026 Ekim dönemi).",
+      "deger": 3,
+      "birim": "adet",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/uluslararasi-makale-sarti-madde-1"
+    },
+    {
+      "id": "gereksinim-m2-yayin-3",
+      "cumle": "Madde 2: doktora/uzmanlık sonrası en az 3 yayın (en az 3 adet; 2026 Ekim dönemi).",
+      "deger": 3,
+      "birim": "adet",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/ulusal-makale-sarti-madde-2"
+    },
+    {
+      "id": "gereksinim-m2-a-2",
+      "cumle": "Madde 2: bu yayınlardan en az 2’si (a) kapsamında (TR Dizin) (en az 2 adet; 2026 Ekim dönemi).",
+      "deger": 2,
+      "birim": "adet",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/ulusal-makale-sarti-madde-2"
+    },
+    {
+      "id": "gereksinim-m2-baslica-2",
+      "cumle": "Madde 2: en az 2 yayında başlıca yazar olmak (en az 2 adet; 2026 Ekim dönemi).",
+      "deger": 2,
+      "birim": "adet",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/ulusal-makale-sarti-madde-2"
+    },
+    {
+      "id": "gereksinim-m3-en-az-1",
+      "cumle": "Madde 3: tezden üretilmiş en az 1 yayın (a–h kapsamında) (en az 1 adet; 2026 Ekim dönemi).",
+      "deger": 1,
+      "birim": "adet",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/tezden-uretilmis-yayin-madde-3"
+    },
+    {
+      "id": "madde-1-asgari",
+      "cumle": "Madde 1 (Uluslararası makale (tezden üretilmemiş)) için asgari puan: 40; doktora/uzmanlık sonrası çalışmalardan sağlanmalıdır (2026 Ekim dönemi).",
+      "deger": 40,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/uluslararasi-makale-sarti-madde-1"
+    },
+    {
+      "id": "madde-3-ust-sinir",
+      "cumle": "Madde 3 (Tezden üretilmiş yayınlar) için toplam üst sınır 20 puandır (2026 Ekim dönemi).",
+      "deger": 20,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/tezden-uretilmis-yayin-madde-3"
+    },
+    {
+      "id": "madde-3-grup-m3-diger-kitap",
+      "cumle": "Madde 3 kapsamında Diğer kitap ve kitap bölümü (g+h) toplamı için üst sınır 5 puandır (2026 Ekim dönemi).",
+      "deger": 5,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/tezden-uretilmis-yayin-madde-3"
+    },
+    {
+      "id": "madde-4-ust-sinir",
+      "cumle": "Madde 4 (Kitap (tezden üretilmemiş)) için toplam üst sınır 20 puandır (2026 Ekim dönemi).",
+      "deger": 20,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/kitap-ve-kitap-bolumu-madde-4"
+    },
+    {
+      "id": "madde-4-grup-m4-diger",
+      "cumle": "Madde 4 kapsamında Diğer kitap ve bölüm (c+d) toplamı için üst sınır 5 puandır (2026 Ekim dönemi).",
+      "deger": 5,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/kitap-ve-kitap-bolumu-madde-4"
+    },
+    {
+      "id": "madde-5-asgari",
+      "cumle": "Madde 5 (Atıf) için asgari puan: 5; doktora/uzmanlık sonrası çalışmalardan sağlanmalıdır (2026 Ekim dönemi).",
+      "deger": 5,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/atif-puani-madde-5"
+    },
+    {
+      "id": "madde-5-ust-sinir",
+      "cumle": "Madde 5 (Atıf) için toplam üst sınır 10 puandır (2026 Ekim dönemi).",
+      "deger": 10,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/atif-puani-madde-5"
+    },
+    {
+      "id": "madde-6-ust-sinir",
+      "cumle": "Madde 6 (Tez danışmanlığı) için toplam üst sınır 10 puandır (2026 Ekim dönemi).",
+      "deger": 10,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/tez-danismanligi-ve-proje-madde-6-7"
+    },
+    {
+      "id": "madde-7-ust-sinir",
+      "cumle": "Madde 7 (Proje) için toplam üst sınır 20 puandır (2026 Ekim dönemi).",
+      "deger": 20,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/tez-danismanligi-ve-proje-madde-6-7"
+    },
+    {
+      "id": "madde-8-asgari",
+      "cumle": "Madde 8 (Bilimsel toplantı (tezden üretilmemiş)) için asgari puan: 5; doktora/uzmanlık sonrası çalışmalardan sağlanmalıdır (2026 Ekim dönemi).",
+      "deger": 5,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/bilimsel-toplanti-sarti-madde-8"
+    },
+    {
+      "id": "madde-8-ust-sinir",
+      "cumle": "Madde 8 (Bilimsel toplantı (tezden üretilmemiş)) için toplam üst sınır 10 puandır (2026 Ekim dönemi).",
+      "deger": 10,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/bilimsel-toplanti-sarti-madde-8"
+    },
+    {
+      "id": "madde-9-asgari",
+      "cumle": "Madde 9 (Eğitim-öğretim (doktora/uzmanlık sonrası)) için asgari puan: 2; doktora/uzmanlık sonrası çalışmalardan sağlanmalıdır (2026 Ekim dönemi).",
+      "deger": 2,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/egitim-ogretim-sarti-madde-9"
+    },
+    {
+      "id": "madde-9-ust-sinir",
+      "cumle": "Madde 9 (Eğitim-öğretim (doktora/uzmanlık sonrası)) için toplam üst sınır 6 puandır (2026 Ekim dönemi).",
+      "deger": 6,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/egitim-ogretim-sarti-madde-9"
+    },
+    {
+      "id": "madde-11-ust-sinir",
+      "cumle": "Madde 11 (Ödül) için toplam üst sınır 25 puandır (2026 Ekim dönemi).",
+      "deger": 25,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/patent-odul-editorluk-ve-diger-madde-10-13"
+    },
+    {
+      "id": "madde-12-ust-sinir",
+      "cumle": "Madde 12 (Editörlük) için toplam üst sınır 4 puandır (2026 Ekim dönemi).",
+      "deger": 4,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/patent-odul-editorluk-ve-diger-madde-10-13"
+    },
+    {
+      "id": "madde-13-ust-sinir",
+      "cumle": "Madde 13 (Diğer) için toplam üst sınır 10 puandır (2026 Ekim dönemi).",
+      "deger": 10,
+      "birim": "puan",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/kosullar/patent-odul-editorluk-ve-diger-madde-10-13"
+    },
+    {
+      "id": "yazar-payi-iki-yazar-baslica",
+      "cumle": "İki yazarlı makalede başlıca yazar puanın %80 kadarını alır (2026 Ekim dönemi).",
+      "deger": 0.8,
+      "birim": "oran",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/sorular/makale-puani-yazar-sayisina-gore-nasil-bolunur"
+    },
+    {
+      "id": "yazar-payi-iki-yazar-ikinci",
+      "cumle": "İki yazarlı makalede ikinci yazar puanın %50 kadarını alır (2026 Ekim dönemi).",
+      "deger": 0.5,
+      "birim": "oran",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/sorular/makale-puani-yazar-sayisina-gore-nasil-bolunur"
+    },
+    {
+      "id": "yazar-payi-uc-ve-uzeri-baslica",
+      "cumle": "Üç ve daha fazla yazarlı makalede başlıca yazar puanın %50 kadarını alır; kalanı diğer yazarlar eşit paylaşır (2026 Ekim dönemi).",
+      "deger": 0.5,
+      "birim": "oran",
+      "donem": "2026 Ekim",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce41f4f9a0.pdf",
+      "sayfa": "/sorular/makale-puani-yazar-sayisina-gore-nasil-bolunur"
+    },
+    {
+      "id": "donem-2026-ekim-basvuru-baslangic",
+      "cumle": "2026 Ekim Dönemi: doçentlik başvurularının başlangıç tarihi 19 Ekim 2026.",
+      "deger": "2026-10-19",
+      "birim": "tarih",
+      "donem": "2026 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce96ee706f.pdf",
+      "sayfa": "/donem/2026-ekim"
+    },
+    {
+      "id": "donem-2026-ekim-basvuru-bitis",
+      "cumle": "2026 Ekim Dönemi: doçentlik başvurularının bitiş tarihi 30 Ekim 2026.",
+      "deger": "2026-10-30",
+      "birim": "tarih",
+      "donem": "2026 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce96ee706f.pdf",
+      "sayfa": "/donem/2026-ekim"
+    },
+    {
+      "id": "donem-2026-ekim-ucret",
+      "cumle": "2026 Ekim Dönemi: doçentlik başvuru ücreti 8.980,42 TL.",
+      "deger": "8.980,42 TL",
+      "birim": "TL",
+      "donem": "2026 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/6acce96ee706f.pdf",
+      "sayfa": "/donem/2026-ekim"
+    },
+    {
+      "id": "donem-2026-mart-basvuru-baslangic",
+      "cumle": "2026 Mart Dönemi: doçentlik başvurularının başlangıç tarihi 19 Mart 2026.",
+      "deger": "2026-03-19",
+      "birim": "tarih",
+      "donem": "2026 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69d6056d87925.pdf",
+      "sayfa": "/donem/2026-mart"
+    },
+    {
+      "id": "donem-2026-mart-basvuru-bitis",
+      "cumle": "2026 Mart Dönemi: doçentlik başvurularının bitiş tarihi 31 Mart 2026.",
+      "deger": "2026-03-31",
+      "birim": "tarih",
+      "donem": "2026 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69d6056d87925.pdf",
+      "sayfa": "/donem/2026-mart"
+    },
+    {
+      "id": "donem-2026-mart-ucret",
+      "cumle": "2026 Mart Dönemi: doçentlik başvuru ücreti 7.910,86 TL.",
+      "deger": "7.910,86 TL",
+      "birim": "TL",
+      "donem": "2026 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69d6056d87925.pdf",
+      "sayfa": "/donem/2026-mart"
+    }
+  ]
+}
