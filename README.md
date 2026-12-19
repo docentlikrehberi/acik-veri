@@ -10,6 +10,8 @@ Dosyalar sitedeki uçların anlık kopyasıdır; her veri seti resmî kaynağa (
 | `data/tablo10.json` | ÜAK Tablo 10 puan tablosu (tablo10.json) | https://docentlikrehberi.com/tablo10.json |
 | `data/universite-atama-kriterleri.json` | Üniversite atama kriterleri dizini | https://docentlikrehberi.com/universite-atama-kriterleri.json |
 | `data/universite-atama-kriterleri.csv` | Üniversite atama kriterleri dizini | https://docentlikrehberi.com/universite-atama-kriterleri.csv |
+| `data/bilim-alanlari.json` | Sağlık Bilimleri bilim alanları ve ÜAK kodları | https://docentlikrehberi.com/bilim-alanlari.json |
+| `data/bilim-alanlari.csv` | Sağlık Bilimleri bilim alanları ve ÜAK kodları | https://docentlikrehberi.com/bilim-alanlari.csv |
 
 ## Doçentlik olguları (facts.json)
 
@@ -53,6 +55,19 @@ YÖK listesindeki 181 üniversite için tür, resmî belge adresi, sitede özet 
   - `sitedeSayfa`: Özet sayfasının mutlak adresi; özet yoksa boş.
   - `belgeTarihleri`: Belge notunda geçen tarihler (GG.AA.YYYY); kabul ve yürürlük ayrımı yapılmaz.
   - `docentDil, drOgrDil`: Dil hücresi (dizin sayfasındaki kuralla aynı).
+
+## Sağlık Bilimleri bilim alanları ve ÜAK kodları
+
+ÜAK bilim alanı listesinin Sağlık Bilimleri satırları: kod, alan adı, grup (Tıp, Diş Hekimliği vb.), yalnız bu dönem açık işareti ve sitedeki alan sayfası.
+
+- Biçim: JSON ve CSV (UTF-8, BOM’lu)
+- Güncelleme: ÜAK listesinin ayrıştırılmış sürümünden üretilir; yeni dönem listesi okununca değişir. Çıktıda listenin okunma tarihi yazar.
+- Alanlar:
+  - `kod`: ÜAK bilim alanı kodu (listede yazıldığı gibi).
+  - `alan`: Bilim alanının adı.
+  - `grup`: ÜAK listesindeki grup başlığı (ör. Tıp, Diş Hekimliği).
+  - `sitedeSayfa`: Sitedeki alan sayfasının mutlak adresi; aynı adlı birden çok kod aynı sayfaya bağlanır.
+  - `yalnizBuDonem`: ÜAK listesinde yıldızla işaretli mi (dipnot: yalnız bu dönem için başvuruya açılmıştır).
 
 ## Lisans ve atıf
 

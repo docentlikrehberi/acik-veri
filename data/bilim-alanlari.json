@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 1,
+  "baslik": "Sağlık Bilimleri doçentlik bilim alanları",
+  "kaynak": "https://www.uak.gov.tr/documents/documents/6ad763005bd21.pdf",
+  "kaynakAdi": "ÜAK — Bilim/Sanat Alanları ve Anahtar Kelimeler (2026 Ekim Dönemi)",
+  "okunmaTarihi": "2026-11-19",
+  "not": "ÜAK listesinin Sağlık Bilimleri satırları; Sağlık Bilimleri’nde anahtar kelime sütunu yoktur. Bilgilendirme amaçlıdır; bağlayıcı olan ÜAK belgesidir.",
+  "satirSayisi": 179,
+  "gruplar": [
+    "Tıp",
+    "Diş Hekimliği",
+    "Veteriner Hekimlik",
+    "Eczacılık",
+    "Hemşirelik",
+    "Ebelik",
+    "Çok Disiplinli Sağlık Bilimleri",
+    "Sağlıkla İlgili Çok Disiplinli Bilimler"
+  ],
+  "alanlarSozlugu": {
+    "kod": "ÜAK bilim alanı kodu (listede yazıldığı gibi).",
+    "alan": "Bilim alanının adı.",
+    "grup": "ÜAK listesindeki grup başlığı (ör. Tıp, Diş Hekimliği).",
+    "sitedeSayfa": "Sitedeki alan sayfasının mutlak adresi; aynı adlı birden çok kod aynı sayfaya bağlanır.",
+    "yalnizBuDonem": "ÜAK listesinde yıldızla işaretli mi (dipnot: yalnız bu dönem için başvuruya açılmıştır)."
+  },
+  "alanlar": [
+    {
+      "kod": "1001",
+      "alan": "Acil Tıp",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/acil-tip",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1002",
+      "alan": "Adli Tıp",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/adli-tip",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1004",
+      "alan": "Aile Hekimliği",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/aile-hekimligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1005",
+      "alan": "Anatomi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/anatomi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1008",
+      "alan": "Biyofizik",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/biyofizik",
+      "yalnizBuDonem": true
+    },
+    {
+      "kod": "1009",
+      "alan": "Biyoistatistik",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/biyoistatistik",
+      "yalnizBuDonem": true
+    },
+    {
+      "kod": "1011",
+      "alan": "Çocuk Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012",
+      "alan": "Çocuk Sağlığı ve Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,16",
+      "alan": "Çocuk Acil (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-acil-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,17",
+      "alan": "Çocuk Endokrinolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-endokrinolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,18",
+      "alan": "Çocuk Enfeksiyon Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-enfeksiyon-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,19",
+      "alan": "Çocuk Gastroenterolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-gastroenterolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,20",
+      "alan": "Çocuk Genetik Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-genetik-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,21",
+      "alan": "Çocuk Göğüs Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-gogus-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,22",
+      "alan": "Çocuk Hematolojisi ve Onkolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-hematolojisi-ve-onkolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,31",
+      "alan": "Çocuk İmmünolojisi ve Allerji Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-immunolojisi-ve-allerji-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,24",
+      "alan": "Çocuk Kardiyolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-kardiyolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,25",
+      "alan": "Çocuk Metabolizma Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-metabolizma-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,26",
+      "alan": "Çocuk Nefrolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-nefrolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,27",
+      "alan": "Çocuk Nörolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-norolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,28",
+      "alan": "Çocuk Romatolojisi (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-romatolojisi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,03",
+      "alan": "Çocuk Sağlığı ve Hastalıkları (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-sagligi-ve-hastaliklari-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,29",
+      "alan": "Çocuk Yoğun Bakımı (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-yogun-bakimi-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,32",
+      "alan": "Gelişimsel Pediatri (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/gelisimsel-pediatri-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,30",
+      "alan": "Neonatoloji (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/neonatoloji-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1012,33",
+      "alan": "Sosyal Pediatri (Çocuk Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/sosyal-pediatri-cocuk-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1014",
+      "alan": "Deri ve Zührevi Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/deri-ve-zuhrevi-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1016",
+      "alan": "Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/enfeksiyon-hastaliklari-ve-klinik-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1022",
+      "alan": "Fiziksel Tıp ve Rehabilitasyon",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/fiziksel-tip-ve-rehabilitasyon",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1023",
+      "alan": "Fizyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/fizyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1026",
+      "alan": "Göğüs Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/gogus-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1027",
+      "alan": "Göğüs Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/gogus-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1028",
+      "alan": "Göz Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/goz-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1030",
+      "alan": "Hava ve Uzay Hekimliği",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hava-ve-uzay-hekimligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1033",
+      "alan": "Histoloji ve Embriyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/histoloji-ve-embriyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034",
+      "alan": "İç Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,12",
+      "alan": "Endokrinoloji ve Metabolizma Hastalıkları (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/endokrinoloji-ve-metabolizma-hastaliklari-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,13",
+      "alan": "Gastroenteroloji (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/gastroenteroloji-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,14",
+      "alan": "Geriatri (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/geriatri-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,15",
+      "alan": "Hematoloji (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hematoloji-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,07",
+      "alan": "İç Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,16",
+      "alan": "Nefroloji (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/nefroloji-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1034,17",
+      "alan": "Tıbbi Onkoloji (İç Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-onkoloji-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1036",
+      "alan": "Kalp ve Damar Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kalp-ve-damar-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1037",
+      "alan": "Kardiyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kardiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1040",
+      "alan": "Nöroloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/noroloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1042",
+      "alan": "Nükleer Tıp",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/nukleer-tip",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1046",
+      "alan": "Ortopedi ve Travmatoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ortopedi-ve-travmatoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1052",
+      "alan": "Radyasyon Onkolojisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/radyasyon-onkolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1054",
+      "alan": "Spor Hekimliği",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/spor-hekimligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1057",
+      "alan": "Tıbbi Ekoloji ve Hidroklimatoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-ekoloji-ve-hidroklimatoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1066",
+      "alan": "Tıbbi Genetik",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-genetik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039",
+      "alan": "Tıbbi Mikrobiyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039,01",
+      "alan": "Bakteriyoloji (Tıbbi Mikrobiyoloji)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/bakteriyoloji-tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039,08",
+      "alan": "Tıbbi Mikoloji (Tıbbi Mikrobiyoloji)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-mikoloji-tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039,09",
+      "alan": "Tıbbi Mikrobiyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039,10",
+      "alan": "Tıbbi Parazitoloji (Tıbbi Mikrobiyoloji)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-parazitoloji-tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1039,11",
+      "alan": "Tıbbi Viroloji (Tıbbi Mikrobiyoloji)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-viroloji-tibbi-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1058",
+      "alan": "Tıbbi Patoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-patoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1056",
+      "alan": "Tıp Eğitimi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tip-egitimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1059",
+      "alan": "Tıp Tarihi ve Etik",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tip-tarihi-ve-etik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1060",
+      "alan": "Üroloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/uroloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1070",
+      "alan": "Ağız, Yüz ve Çene Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/agiz-yuz-ve-cene-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1071",
+      "alan": "Algoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/algoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1072",
+      "alan": "Anesteziyoloji ve Reanimasyon",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/anesteziyoloji-ve-reanimasyon",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1073",
+      "alan": "Askeri Sağlık Hizmetleri",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/askeri-saglik-hizmetleri",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1074",
+      "alan": "Beyin ve Sinir Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/beyin-ve-sinir-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1076",
+      "alan": "Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-ve-ergen-ruh-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1078",
+      "alan": "Genel Cerrahi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/genel-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1078,01",
+      "alan": "Cerrahi Onkoloji (Genel Cerrahi)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cerrahi-onkoloji-genel-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1078,02",
+      "alan": "Gastroenteroloji Cerrahisi (Genel Cerrahi)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/gastroenteroloji-cerrahisi-genel-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1078,03",
+      "alan": "Genel Cerrahi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/genel-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1078,04",
+      "alan": "Harp Cerrahisi (Genel Cerrahi)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/harp-cerrahisi-genel-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1079",
+      "alan": "Halk Sağlığı",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/halk-sagligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1079,03",
+      "alan": "Çevre Sağlığı (Halk Sağlığı)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cevre-sagligi-halk-sagligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1082",
+      "alan": "Kadın Hastalıkları ve Doğum",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kadin-hastaliklari-ve-dogum",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1082,01",
+      "alan": "Jinekolojik Onkoloji Cerrahisi (Kadın Hastalıkları ve Doğum)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/jinekolojik-onkoloji-cerrahisi-kadin-hastaliklari-ve-dogum",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1082,02",
+      "alan": "Kadın Hastalıkları ve Doğum",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kadin-hastaliklari-ve-dogum",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1082,03",
+      "alan": "Perinatoloji (Kadın Hastalıkları ve Doğum)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/perinatoloji-kadin-hastaliklari-ve-dogum",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1083",
+      "alan": "Kulak Burun Boğaz Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kulak-burun-bogaz-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1084",
+      "alan": "Plastik, Rekonstrüktif ve Estetik Cerrahi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/plastik-rekonstruktif-ve-estetik-cerrahi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1085",
+      "alan": "Radyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/radyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1087",
+      "alan": "Ruh Sağlığı ve Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ruh-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1087,01",
+      "alan": "Askeri Psikiyatri (Ruh Sağlığı ve Hastalıkları)",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/askeri-psikiyatri-ruh-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1087,02",
+      "alan": "Ruh Sağlığı ve Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ruh-sagligi-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1088",
+      "alan": "Su Altı Hekimliği ve Hiperbarik Tıp",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/su-alti-hekimligi-ve-hiperbarik-tip",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1090",
+      "alan": "Tıbbi Biyokimya",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-biyokimya",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1091",
+      "alan": "Tıbbi Biyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-biyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1092",
+      "alan": "Tıbbi Farmakoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/tibbi-farmakoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10107",
+      "alan": "Çocuk Kalp ve Damar Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-kalp-ve-damar-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10108",
+      "alan": "Klinik Nörofizyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/klinik-norofizyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10109",
+      "alan": "Çocuk Radyolojisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-radyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10110",
+      "alan": "Sitopatoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/sitopatoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10117",
+      "alan": "Çocuk Ürolojisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-urolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10118",
+      "alan": "El Cerrahisi",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/el-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10119",
+      "alan": "İmmünoloji ve Alerji Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/immunoloji-ve-alerji-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10120",
+      "alan": "İş ve Meslek Hastalıkları",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/is-ve-meslek-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10121",
+      "alan": "Temel İmmünoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/temel-immunoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10122",
+      "alan": "Yoğun Bakım",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/yogun-bakim",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10123",
+      "alan": "Romatoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/romatoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10124",
+      "alan": "Epidemiyoloji",
+      "grup": "Tıp",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/epidemiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,01",
+      "alan": "Ağız, Diş ve Çene Cerrahisi",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/agiz-dis-ve-cene-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,02",
+      "alan": "Ağız, Diş ve Çene Radyolojisi",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/agiz-dis-ve-cene-radyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,03",
+      "alan": "Çocuk Diş Hekimliği",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-dis-hekimligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,04",
+      "alan": "Endodonti",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/endodonti",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,05",
+      "alan": "Ortodonti",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ortodonti",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,06",
+      "alan": "Periodontoloji",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/periodontoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,07",
+      "alan": "Protetik Diş Tedavisi",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/protetik-dis-tedavisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10101,08",
+      "alan": "Restoratif Diş Tedavisi",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/restoratif-dis-tedavisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10111",
+      "alan": "Oral İmplantoloji",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/oral-implantoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10112",
+      "alan": "Oral Patoloji",
+      "grup": "Diş Hekimliği",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/oral-patoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,01",
+      "alan": "Dölerme ve Suni Tohumlama",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/dolerme-ve-suni-tohumlama",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,02",
+      "alan": "Hayvan Besleme ve Beslenme Hastalıkları",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hayvan-besleme-ve-beslenme-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,03",
+      "alan": "Hayvan Sağlığı Ekonomisi ve İşletmeciliği",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hayvan-sagligi-ekonomisi-ve-isletmeciligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,38",
+      "alan": "Laboratuvar Hayvanları",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/laboratuvar-hayvanlari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,19",
+      "alan": "Veteriner Anatomisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-anatomisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,34",
+      "alan": "Veteriner Biyoistatistiği",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-biyoistatistigi",
+      "yalnizBuDonem": true
+    },
+    {
+      "kod": "10102,20",
+      "alan": "Veteriner Biyokimyası",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-biyokimyasi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,21",
+      "alan": "Veteriner Cerrahisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-cerrahisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,22",
+      "alan": "Veteriner Doğum ve Jinekolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-dogum-ve-jinekolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,23",
+      "alan": "Veteriner Farmakoloji ve Toksikolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-farmakoloji-ve-toksikolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,24",
+      "alan": "Veteriner Fizyolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-fizyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,33",
+      "alan": "Veteriner Genetiği",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-genetigi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,25",
+      "alan": "Veteriner Gıda Hijyeni ve Teknolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-gida-hijyeni-ve-teknolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,41",
+      "alan": "Veteriner Gıda Hijyeni ve Üretimi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-gida-hijyeni-ve-uretimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,39",
+      "alan": "Veteriner Halk Sağlığı",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-halk-sagligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,11",
+      "alan": "Veteriner Hekimlik Tarihi ve Etik",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-hekimlik-tarihi-ve-etik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,26",
+      "alan": "Veteriner Histoloji ve Embriyolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-histoloji-ve-embriyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,27",
+      "alan": "Veteriner İç Hastalıkları",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-ic-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,40",
+      "alan": "Veteriner Medikal Biyolojisi ve Genetiği",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-medikal-biyolojisi-ve-genetigi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,28",
+      "alan": "Veteriner Mikrobiyolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-mikrobiyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,29",
+      "alan": "Veteriner Parazitolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-parazitolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,30",
+      "alan": "Veteriner Patolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-patolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,37",
+      "alan": "Veteriner Radyolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-radyolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,35",
+      "alan": "Veteriner Su Ürünleri ve Hastalıkları",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-su-urunleri-ve-hastaliklari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,31",
+      "alan": "Veteriner Virolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-virolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,32",
+      "alan": "Veteriner Zootekni",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/veteriner-zootekni",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10102,36",
+      "alan": "Yaban Hayvanları ve Ekolojisi",
+      "grup": "Veteriner Hekimlik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/yaban-hayvanlari-ve-ekolojisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,11",
+      "alan": "Eczacılık Biyokimyası",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/eczacilik-biyokimyasi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,01",
+      "alan": "Eczacılık İşletmeciliği",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/eczacilik-isletmeciligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,09",
+      "alan": "Eczacılıkta Analitik Kimya",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/eczacilikta-analitik-kimya",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,13",
+      "alan": "Farmakognozi",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmakognozi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,03",
+      "alan": "Farmakoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmakoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,04",
+      "alan": "Farmasotik Biyoteknoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-biyoteknoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,14",
+      "alan": "Farmasotik Botanik",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-botanik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,05",
+      "alan": "Farmasotik Kimya",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-kimya",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,12",
+      "alan": "Farmasotik Mikrobiyoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-mikrobiyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,06",
+      "alan": "Farmasotik Teknoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-teknoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,07",
+      "alan": "Farmasotik Toksikoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/farmasotik-toksikoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,08",
+      "alan": "Klinik Eczacılık",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/klinik-eczacilik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10103,10",
+      "alan": "Radyofarmasi",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/radyofarmasi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10113",
+      "alan": "Fitofarmasi",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/fitofarmasi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10114",
+      "alan": "Biyofarmasotik ve Farmakokinetik",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/biyofarmasotik-ve-farmakokinetik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10115",
+      "alan": "Kozmetoloji",
+      "grup": "Eczacılık",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kozmetoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,01",
+      "alan": "Cerrahi Hastalıklar Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cerrahi-hastaliklar-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,08",
+      "alan": "Çocuk Sağlığı ve Hastalıkları Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-sagligi-ve-hastaliklari-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,02",
+      "alan": "Dahili Hastalıklar Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/dahili-hastaliklar-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,03",
+      "alan": "Doğum ve Kadın Hastalıkları Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/dogum-ve-kadin-hastaliklari-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,05",
+      "alan": "Halk Sağlığı Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/halk-sagligi-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,09",
+      "alan": "Hemşirelik Eğitimi",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hemsirelik-egitimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,10",
+      "alan": "Hemşirelik Esasları",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hemsirelik-esaslari",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,11",
+      "alan": "Hemşirelikte Yönetim",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/hemsirelikte-yonetim",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "1032,07",
+      "alan": "Psikiyatri Hemşireliği",
+      "grup": "Hemşirelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/psikiyatri-hemsireligi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10104,01",
+      "alan": "Ebelik",
+      "grup": "Ebelik",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ebelik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,01",
+      "alan": "Beslenme ve Diyetetik",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/beslenme-ve-diyetetik",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,09",
+      "alan": "Çocuk Gelişimi",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/cocuk-gelisimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,02",
+      "alan": "Dil ve Konuşma Terapisi",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/dil-ve-konusma-terapisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,03",
+      "alan": "Ergoterapi",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/ergoterapi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,08",
+      "alan": "Fizyopatoloji",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/fizyopatoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,04",
+      "alan": "Fizyoterapi ve Rehabilitasyon",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/fizyoterapi-ve-rehabilitasyon",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,05",
+      "alan": "Odyoloji",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/odyoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,06",
+      "alan": "Sinirbilimi",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/sinirbilimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10105,07",
+      "alan": "Toksikoloji",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/toksikoloji",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10116",
+      "alan": "Moleküler Tıp",
+      "grup": "Çok Disiplinli Sağlık Bilimleri",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/molekuler-tip",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10106,05",
+      "alan": "KBRN (Kimyasal, Biyolojik, Radyolojik, Nükleer)",
+      "grup": "Sağlıkla İlgili Çok Disiplinli Bilimler",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/kbrn-kimyasal-biyolojik-radyolojik-nukleer",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10106,04",
+      "alan": "Sağlık Bilişimi",
+      "grup": "Sağlıkla İlgili Çok Disiplinli Bilimler",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/saglik-bilisimi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10106,01",
+      "alan": "Sağlık Ekonomisi",
+      "grup": "Sağlıkla İlgili Çok Disiplinli Bilimler",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/saglik-ekonomisi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10106,02",
+      "alan": "Sağlık Fiziği",
+      "grup": "Sağlıkla İlgili Çok Disiplinli Bilimler",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/saglik-fizigi",
+      "yalnizBuDonem": false
+    },
+    {
+      "kod": "10106,03",
+      "alan": "Sağlık Yönetimi",
+      "grup": "Sağlıkla İlgili Çok Disiplinli Bilimler",
+      "sitedeSayfa": "https://docentlikrehberi.com/kosullar/alan/saglik-yonetimi",
+      "yalnizBuDonem": false
+    }
+  ]
+}
