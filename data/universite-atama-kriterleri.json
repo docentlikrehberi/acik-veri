@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "baslik": "Üniversite atama kriterleri dizini",
   "kaynak": "https://personel.yok.gov.tr/tr/page/284",
   "yokListesiOkunmaTarihi": "2026-12-17",
@@ -15,7 +15,10 @@
     "docentDil": "Doçent kadrosu yabancı dil hücresi: \"NN puan\", \"Koşullu — sayfaya bakın\", \"Aranmıyor\", \"Eşik belirtilmemiş\" ya da \"Metinde yok\"; özet yoksa boş.",
     "docentDilMadde": "Doçent dil koşulunun geçtiği madde numarası; yoksa boş.",
     "drOgrDil": "Dr. öğretim üyesi kadrosu için aynı hücre.",
-    "drOgrDilMadde": "Dr. öğretim üyesi dil koşulunun geçtiği madde numarası; yoksa boş."
+    "drOgrDilMadde": "Dr. öğretim üyesi dil koşulunun geçtiği madde numarası; yoksa boş.",
+    "profesorBolumu": "Sitedeki özette profesör kadrosu için ek koşullar bölümü var mı; özet yoksa boş.",
+    "profesorDil": "Profesör kadrosu için aynı dil hücresi; profesör bölümü yoksa boş.",
+    "profesorDilMadde": "Profesör dil koşulunun geçtiği madde numarası; yoksa boş."
   },
   "universiteler": [
     {
@@ -28,7 +31,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Acıbadem Mehmet Ali Aydınlar Üniversitesi",
@@ -40,7 +46,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Adana Alparslan Türkeş Bilim Ve Teknoloji Üniversitesi",
@@ -52,7 +61,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Adıyaman Üniversitesi",
@@ -66,7 +78,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 8"
+      "drOgrDilMadde": "Madde 8",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Afyon Kocatepe Üniversitesi",
@@ -78,7 +93,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
@@ -90,7 +108,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Ağrı İbrahim Çeçen Üniversitesi",
@@ -102,7 +123,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Akdeniz Üniversitesi",
@@ -116,7 +140,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": null
     },
     {
       "universite": "Aksaray Üniversitesi",
@@ -132,7 +159,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 6(6)"
     },
     {
       "universite": "Alanya Alaaddin Keykubat Üniversitesi",
@@ -144,7 +174,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Alanya Üniversitesi",
@@ -156,7 +189,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Altınbaş Üniversitesi",
@@ -168,7 +204,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Amasya Üniversitesi",
@@ -180,7 +219,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Anadolu Üniversitesi",
@@ -192,7 +234,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Bilim Üniversitesi",
@@ -204,7 +249,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Hacı Bayram Veli Üniversitesi",
@@ -216,7 +264,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Müzik Ve Güzel Sanatlar Üniversitesi",
@@ -228,7 +279,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Sosyal Bilimler Üniversitesi",
@@ -240,7 +294,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Üniversitesi",
@@ -254,7 +311,10 @@
       "docentDil": "70 puan",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": null
     },
     {
       "universite": "Ankara Yıldırım Beyazıt Üniversitesi",
@@ -269,7 +329,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 7",
       "drOgrDil": "Koşullu (yalnız yeniden atamada anılıyor) — sayfaya bakın",
-      "drOgrDilMadde": "Madde 6"
+      "drOgrDilMadde": "Madde 6",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 7"
     },
     {
       "universite": "Antalya Bilim Üniversitesi",
@@ -281,7 +344,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ardahan Üniversitesi",
@@ -293,7 +359,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Artvin Çoruh Üniversitesi",
@@ -305,7 +374,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ataşehir Adıgüzel Meslek Yüksekokulu",
@@ -317,7 +389,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Atatürk Üniversitesi",
@@ -331,7 +406,10 @@
       "docentDil": "70 puan",
       "docentDilMadde": "Madde 6",
       "drOgrDil": "70 puan",
-      "drOgrDilMadde": "Madde 6"
+      "drOgrDilMadde": "Madde 6",
+      "profesorBolumu": true,
+      "profesorDil": "70 puan",
+      "profesorDilMadde": "Madde 6"
     },
     {
       "universite": "Atılım Üniversitesi",
@@ -343,7 +421,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Aydın Adnan Menderes Üniversitesi",
@@ -355,7 +436,10 @@
       "docentDil": "55 puan",
       "docentDilMadde": "Madde 5(7)",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Bahçeşehir Üniversitesi",
@@ -367,7 +451,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Balıkesir Üniversitesi",
@@ -379,7 +466,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Aranmıyor",
-      "drOgrDilMadde": "C-2"
+      "drOgrDilMadde": "C-2",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Bandırma Onyedi Eylül Üniversitesi",
@@ -391,7 +481,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bartın Üniversitesi",
@@ -403,7 +496,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Başkent Üniversitesi",
@@ -415,7 +511,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Batman Üniversitesi",
@@ -427,7 +526,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bayburt Üniversitesi",
@@ -439,7 +541,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Beykent Üniversitesi",
@@ -451,7 +556,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bezm-İ Alem Üniversitesi",
@@ -463,7 +571,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bilecik Şeyh Edebali Üniversitesi",
@@ -475,7 +586,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bingöl Üniversitesi",
@@ -487,7 +601,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Biruni Üniversitesi",
@@ -499,7 +616,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bitlis Eren Üniversitesi",
@@ -511,7 +631,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Boğaziçi Üniversitesi",
@@ -523,7 +646,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bolu Abant İzzet Baysal Üniversitesi",
@@ -535,7 +661,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Burdur Mehmet Akif Ersoy Üniversitesi",
@@ -547,7 +676,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bursa Teknik Üniversitesi",
@@ -559,7 +691,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Bursa Uludağ Üniversitesi",
@@ -571,9 +706,12 @@
         "24.09.2026"
       ],
       "docentDil": "Koşullu — sayfaya bakın",
-      "docentDilMadde": "Madde 12",
+      "docentDilMadde": "Madde 12(1)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 12(2)"
+      "drOgrDilMadde": "Madde 12(2)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 12(1)"
     },
     {
       "universite": "Çağ Üniversitesi",
@@ -585,7 +723,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Çanakkale Onsekiz Mart Üniversitesi",
@@ -600,7 +741,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Çankaya Üniversitesi",
@@ -612,7 +756,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Çankırı Karatekin Üniversitesi",
@@ -624,7 +771,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Çukurova Üniversitesi",
@@ -641,7 +791,10 @@
       "docentDil": "70 puan",
       "docentDilMadde": "Madde 1.3.10",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 1.3.10"
+      "drOgrDilMadde": "Madde 1.3.10",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 1.3.10"
     },
     {
       "universite": "Dicle Üniversitesi",
@@ -656,7 +809,10 @@
       "docentDil": "Eşik belirtilmemiş",
       "docentDilMadde": "Madde 11",
       "drOgrDil": "60 puan",
-      "drOgrDilMadde": "Madde 11"
+      "drOgrDilMadde": "Madde 11",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Doğuş Üniversitesi",
@@ -668,7 +824,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Dokuz Eylül Üniversitesi",
@@ -678,9 +837,12 @@
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/dokuz-eylul-universitesi-atama-kriterleri",
       "belgeTarihleri": [],
       "docentDil": "65 puan",
-      "docentDilMadde": "Madde 1.12",
+      "docentDilMadde": "Madde 1.13.1",
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": "Madde 1.12"
+      "drOgrDilMadde": "Madde 1.12.1",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 1.14.2"
     },
     {
       "universite": "Düzce Üniversitesi",
@@ -695,7 +857,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Ege Üniversitesi",
@@ -707,7 +872,10 @@
       "docentDil": "70 puan",
       "docentDilMadde": "Madde 9",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 9"
     },
     {
       "universite": "Erciyes Üniversitesi",
@@ -717,9 +885,12 @@
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/erciyes-universitesi-atama-kriterleri",
       "belgeTarihleri": [],
       "docentDil": "65 puan",
-      "docentDilMadde": null,
-      "drOgrDil": "65 puan",
-      "drOgrDilMadde": null
+      "docentDilMadde": "Madde 3(i)",
+      "drOgrDil": "65 puan (doçentle aynı)",
+      "drOgrDilMadde": "Madde 3",
+      "profesorBolumu": true,
+      "profesorDil": "65 puan (doçentle aynı)",
+      "profesorDilMadde": "Madde 3(i)"
     },
     {
       "universite": "Erzincan Binali Yıldırım Üniversitesi",
@@ -733,7 +904,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 5"
+      "drOgrDilMadde": "Madde 5",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Erzurum Teknik Üniversitesi",
@@ -745,7 +919,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Eskişehir Osmangazi Üniversitesi",
@@ -760,7 +937,10 @@
       "docentDil": "65 puan",
       "docentDilMadde": "Madde 4.3",
       "drOgrDil": "Eşik belirtilmemiş",
-      "drOgrDilMadde": "Madde 2.1"
+      "drOgrDilMadde": "Madde 2.1",
+      "profesorBolumu": true,
+      "profesorDil": "65 puan",
+      "profesorDilMadde": "Madde 5.2"
     },
     {
       "universite": "Eskişehir Teknik Üniversitesi",
@@ -772,7 +952,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Fatih Sultan Mehmet Vakıf Üniversitesi",
@@ -784,7 +967,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Fırat Üniversitesi",
@@ -796,7 +982,10 @@
       "docentDil": "65 puan",
       "docentDilMadde": "Madde 11",
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 12(1)(b)"
     },
     {
       "universite": "Galatasaray Üniversitesi",
@@ -808,7 +997,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Gazi Üniversitesi",
@@ -823,7 +1015,10 @@
       "docentDil": "60 puan",
       "docentDilMadde": "Madde 7",
       "drOgrDil": "60 puan (aynı madde dr. öğr. üyesini de kapsıyor)",
-      "drOgrDilMadde": "Madde 7"
+      "drOgrDilMadde": "Madde 7",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 7"
     },
     {
       "universite": "Gaziantep İslam Bilim Ve Teknoloji Üniversitesi",
@@ -835,7 +1030,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Gaziantep Üniversitesi",
@@ -849,7 +1047,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 8(1)(a)"
     },
     {
       "universite": "Gebze Teknik Üniversitesi",
@@ -861,7 +1062,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Giresun Üniversitesi",
@@ -875,7 +1079,10 @@
       "docentDil": "55 puan",
       "docentDilMadde": "Madde 8(2)(c)",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Gümüşhane Üniversitesi",
@@ -887,7 +1094,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Hacettepe Üniversitesi",
@@ -902,7 +1112,10 @@
       "docentDil": "Eşik belirtilmemiş",
       "docentDilMadde": null,
       "drOgrDil": "Eşik belirtilmemiş",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": false,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Hakkari Üniversitesi",
@@ -914,7 +1127,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Haliç Üniversitesi",
@@ -926,7 +1142,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Harran Üniversitesi",
@@ -941,7 +1160,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 9/A",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 10"
     },
     {
       "universite": "Hatay Mustafa Kemal Üniversitesi",
@@ -951,12 +1173,16 @@
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/hatay-mustafa-kemal-universitesi-atama-kriterleri",
       "belgeTarihleri": [
         "19.07.2024",
-        "27.06.2024"
+        "27.06.2024",
+        "30.07.2024"
       ],
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "2.2(d)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "2.1.1(b)"
+      "drOgrDilMadde": "2.1.1(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "2.3(c)"
     },
     {
       "universite": "Hitit Üniversitesi",
@@ -970,7 +1196,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Ibn Haldun Üniversitesi",
@@ -982,7 +1211,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Iğdır Üniversitesi",
@@ -994,7 +1226,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Isparta Uygulamalı Bilimler Üniversitesi",
@@ -1006,7 +1241,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Işık Üniversitesi",
@@ -1018,7 +1256,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İnönü Üniversitesi",
@@ -1032,7 +1273,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 6(1)"
     },
     {
       "universite": "İskenderun Teknik Üniversitesi",
@@ -1044,7 +1288,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul 29 Mayıs Üniversitesi",
@@ -1056,7 +1303,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Arel Üniversitesi",
@@ -1068,7 +1318,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Atlas Üniversitesi",
@@ -1080,7 +1333,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Aydın Üniversitesi",
@@ -1092,7 +1348,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Galata Üniversitesi",
@@ -1104,7 +1363,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Gedik Üniversitesi",
@@ -1116,7 +1378,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Kültür Üniversitesi",
@@ -1128,7 +1393,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Medeniyet Üniversitesi",
@@ -1140,7 +1408,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Medipol Üniversitesi",
@@ -1152,7 +1423,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Nişantaşı Üniversitesi",
@@ -1164,7 +1438,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Okan Üniversitesi",
@@ -1176,7 +1453,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Rumeli Üniversitesi",
@@ -1188,7 +1468,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Sabahattin Zaim Üniversitesi",
@@ -1200,7 +1483,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Teknik Üniversitesi",
@@ -1212,7 +1498,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Ticaret Üniversitesi",
@@ -1224,7 +1513,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Topkapı Üniversitesi",
@@ -1236,7 +1528,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Üniversitesi",
@@ -1247,10 +1542,13 @@
       "belgeTarihleri": [
         "01.06.2026"
       ],
-      "docentDil": "80 puan",
+      "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 8(d)",
       "drOgrDil": "75 puan",
-      "drOgrDilMadde": "Madde 8(b)"
+      "drOgrDilMadde": "Madde 8(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 8(g)"
     },
     {
       "universite": "İstanbul Üniversitesi-Cerrahpaşa",
@@ -1264,7 +1562,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": null,
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": null
     },
     {
       "universite": "İstanbul Yeni Yüzyıl Üniversitesi",
@@ -1276,7 +1577,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstiklal Bilim Ve Teknoloji Üniversitesi",
@@ -1288,7 +1592,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İstinye Üniversitesi",
@@ -1300,7 +1607,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İzmir Bakırçay Üniversitesi",
@@ -1312,7 +1622,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İzmir Demokrasi Üniversitesi",
@@ -1324,7 +1637,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İzmir Kâtip Çelebi Üniversitesi",
@@ -1338,7 +1654,10 @@
       "docentDil": "65 puan",
       "docentDilMadde": null,
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": null
     },
     {
       "universite": "İzmir Konak Meslek Yüksekokulu",
@@ -1350,7 +1669,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "İzmir Yüksek Teknoloji Enstitüsü",
@@ -1362,7 +1684,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kadir Has Üniversitesi",
@@ -1374,7 +1699,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kafkas Üniversitesi",
@@ -1388,7 +1716,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Tablo 1",
       "drOgrDil": "Koşullu — sayfaya bakın (doçentle aynı)",
-      "drOgrDilMadde": "Madde 6(1)"
+      "drOgrDilMadde": "Madde 6(1)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 6(4)(b)"
     },
     {
       "universite": "Kahramanmaraş Sütçü İmam Üniversitesi",
@@ -1403,7 +1734,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 5",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 6(1)"
     },
     {
       "universite": "Karabük Üniversitesi",
@@ -1417,7 +1751,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Karadeniz Teknik Üniversitesi",
@@ -1431,7 +1768,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "EK-1",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "EK-1"
+      "drOgrDilMadde": "EK-1",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Karamanoğlu Mehmetbey Üniversitesi",
@@ -1443,7 +1783,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kastamonu Üniversitesi",
@@ -1455,7 +1798,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kayseri Üniversitesi",
@@ -1467,10 +1813,13 @@
         "03.04.2024",
         "24.10.2024"
       ],
-      "docentDil": "Metinde yok",
+      "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": null
     },
     {
       "universite": "Kırıkkale Üniversitesi",
@@ -1484,7 +1833,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Kırklareli Üniversitesi",
@@ -1496,7 +1848,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kırşehir Ahi Evran Üniversitesi",
@@ -1510,7 +1865,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Eşik belirtilmemiş",
+      "profesorDilMadde": "Madde 12(5)"
     },
     {
       "universite": "Kilis 7 Aralık Üniversitesi",
@@ -1522,7 +1880,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kocaeli Sağlık Ve Teknoloji Üniversitesi",
@@ -1534,7 +1895,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kocaeli Üniversitesi",
@@ -1548,7 +1912,10 @@
       "docentDil": "65 puan",
       "docentDilMadde": "Madde 11(1)(c)",
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": "Madde 11(1)(a)"
+      "drOgrDilMadde": "Madde 11(1)(a)",
+      "profesorBolumu": true,
+      "profesorDil": "65 puan",
+      "profesorDilMadde": "Madde 11(1)(d)"
     },
     {
       "universite": "Konya Gıda Tarım Üniversitesi",
@@ -1560,7 +1927,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Konya Teknik Üniversitesi",
@@ -1572,7 +1942,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kto Karatay Üniversitesi",
@@ -1584,7 +1957,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kütahya Dumlupınar Üniversitesi",
@@ -1596,7 +1972,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Kütahya Sağlık Bilimleri Üniversitesi",
@@ -1612,7 +1991,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Eşik belirtilmemiş",
-      "drOgrDilMadde": "Madde 8"
+      "drOgrDilMadde": "Madde 8",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Lokman Hekim Üniversitesi",
@@ -1624,7 +2006,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Malatya Turgut Özal Üniversitesi",
@@ -1639,7 +2024,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 6",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 6(1)"
     },
     {
       "universite": "Maltepe Üniversitesi",
@@ -1651,7 +2039,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Manisa Celal Bayar Üniversitesi",
@@ -1659,11 +2050,16 @@
       "yokBelgeUrl": "https://personel.yok.gov.tr/tr/document/3069",
       "sitedeOzet": true,
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/manisa-celal-bayar-universitesi-atama-kriterleri",
-      "belgeTarihleri": [],
+      "belgeTarihleri": [
+        "01.06.2026"
+      ],
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 6/8",
       "drOgrDil": "60 puan",
-      "drOgrDilMadde": "Madde 6/8"
+      "drOgrDilMadde": "Madde 6/8",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 15(1)"
     },
     {
       "universite": "Mardin Artuklu Üniversitesi",
@@ -1675,7 +2071,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Marmara Üniversitesi",
@@ -1687,7 +2086,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Mef Üniversitesi",
@@ -1699,7 +2101,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Mersin Üniversitesi",
@@ -1713,7 +2118,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 2.2(d)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 2.1.1(b)"
+      "drOgrDilMadde": "Madde 2.1.1(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 2.3(c)"
     },
     {
       "universite": "Mimar Sinan Güzel Sanatlar Üniversitesi",
@@ -1725,7 +2133,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Muğla Sıtkı Koçman Üniversitesi",
@@ -1737,7 +2148,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Munzur Üniversitesi",
@@ -1749,7 +2163,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Muş Alparslan Üniversitesi",
@@ -1761,7 +2178,10 @@
       "docentDil": "65 puan",
       "docentDilMadde": "Madde 10(1)(a)",
       "drOgrDil": "65 puan",
-      "drOgrDilMadde": "Madde 9(a)"
+      "drOgrDilMadde": "Madde 9(a)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 11(1)(b)"
     },
     {
       "universite": "Necmettin Erbakan Üniversitesi",
@@ -1772,10 +2192,13 @@
       "belgeTarihleri": [
         "01.01.2026"
       ],
-      "docentDil": "70 puan",
+      "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 6(b)",
       "drOgrDil": "70 puan",
-      "drOgrDilMadde": "Madde 7(b)"
+      "drOgrDilMadde": "Madde 7(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 5(1)(b)"
     },
     {
       "universite": "Nevşehir Hacı Bektaşi Veli Üniversitesi",
@@ -1787,7 +2210,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Niğde Ömer Halisdemir Üniversitesi",
@@ -1796,12 +2222,16 @@
       "sitedeOzet": true,
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/nigde-omer-halisdemir-universitesi-atama-kriterleri",
       "belgeTarihleri": [
-        "09/02/2024"
+        "09/02/2024",
+        "27/07/2023"
       ],
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 11(2)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 9(1)"
+      "drOgrDilMadde": "Madde 9(1)(a)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 12(3)"
     },
     {
       "universite": "Ondokuz Mayıs Üniversitesi",
@@ -1809,11 +2239,17 @@
       "yokBelgeUrl": "https://personel.yok.gov.tr/documentFiles/17634002431.Ondokuz%20May%C4%B1s%20%C3%9Cniversitesi%20Kriter.pdf",
       "sitedeOzet": true,
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/ondokuz-mayis-universitesi-atama-kriterleri",
-      "belgeTarihleri": [],
+      "belgeTarihleri": [
+        "06/02/2025",
+        "30/04/2025"
+      ],
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
-      "drOgrDil": "65 puan",
-      "drOgrDilMadde": null
+      "drOgrDil": "Koşullu — sayfaya bakın",
+      "drOgrDilMadde": "Madde 11(1)(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Ordu Üniversitesi",
@@ -1829,7 +2265,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 8",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": "Madde 4(b)",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Orta Doğu Teknik Üniversitesi",
@@ -1841,7 +2280,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Osmaniye Korkut Ata Üniversitesi",
@@ -1853,7 +2295,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ostim Teknik Üniversitesi",
@@ -1865,7 +2310,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Pamukkale Üniversitesi",
@@ -1873,11 +2321,16 @@
       "yokBelgeUrl": "https://personel.yok.gov.tr/documentFiles/17537006202.pamukkaleuniverstesi.pdf",
       "sitedeOzet": true,
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/pamukkale-universitesi-atama-kriterleri",
-      "belgeTarihleri": [],
+      "belgeTarihleri": [
+        "28.09.2023"
+      ],
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Piri Reis Üniversitesi",
@@ -1889,7 +2342,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Recep Tayyip Erdoğan Üniversitesi",
@@ -1900,10 +2356,13 @@
       "belgeTarihleri": [
         "1/5/2025"
       ],
-      "docentDil": "65 puan",
+      "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 8(ç)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 9(ç)"
+      "drOgrDilMadde": "Madde 9(ç)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 7(1)(d)"
     },
     {
       "universite": "Sabancı Üniversitesi",
@@ -1915,7 +2374,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sağlık Bilimleri Üniversitesi",
@@ -1927,7 +2389,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 10(1)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 6(1)"
+      "drOgrDilMadde": "Madde 6(1)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 13(1)"
     },
     {
       "universite": "Sakarya Uygulamalı Bilimler Üniversitesi",
@@ -1939,7 +2404,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sakarya Üniversitesi",
@@ -1947,11 +2415,16 @@
       "yokBelgeUrl": "https://personel.yok.gov.tr/tr/document/2872",
       "sitedeOzet": true,
       "sitedeSayfa": "https://docentlikrehberi.com/kosullar/sakarya-universitesi-atama-kriterleri",
-      "belgeTarihleri": [],
+      "belgeTarihleri": [
+        "26.02.2026"
+      ],
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın (doçentle aynı)",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": "Madde 1.4.3.1",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 1.4.1"
     },
     {
       "universite": "Samsun Üniversitesi",
@@ -1963,7 +2436,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sanko Üniversitesi",
@@ -1975,7 +2451,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Selçuk Üniversitesi",
@@ -1987,7 +2466,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Tablo 1",
       "drOgrDil": "Koşullu — sayfaya bakın (doçentle aynı)",
-      "drOgrDilMadde": "Tablo 1"
+      "drOgrDilMadde": "Tablo 1",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Tablo 1"
     },
     {
       "universite": "Siirt Üniversitesi",
@@ -1999,7 +2481,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sinop Üniversitesi",
@@ -2011,7 +2496,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sivas Bilim Ve Teknoloji Üniversitesi",
@@ -2023,7 +2511,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Sivas Cumhuriyet Üniversitesi",
@@ -2034,8 +2525,11 @@
       "belgeTarihleri": [],
       "docentDil": "Eşik belirtilmemiş",
       "docentDilMadde": "Madde 13(a)",
-      "drOgrDil": "55 puan",
-      "drOgrDilMadde": "Madde 15"
+      "drOgrDil": "Koşullu — sayfaya bakın",
+      "drOgrDilMadde": "Madde 15(a)",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     },
     {
       "universite": "Süleyman Demirel Üniversitesi",
@@ -2047,12 +2541,16 @@
         "28/01/2026",
         "01.01.2027",
         "20/12/2018",
-        "31/12/2026"
+        "31/12/2026",
+        "19.12.2026"
       ],
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 9(5)",
       "drOgrDil": "Koşullu — sayfaya bakın (doçentle aynı)",
-      "drOgrDilMadde": "Madde 9(5)"
+      "drOgrDilMadde": "Madde 9(5)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 9(5)"
     },
     {
       "universite": "Şırnak Üniversitesi",
@@ -2064,7 +2562,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Tarsus Üniversitesi",
@@ -2076,7 +2577,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ted Üniversitesi",
@@ -2088,7 +2592,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Tekirdağ Namık Kemal Üniversitesi",
@@ -2100,7 +2607,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 10(2)",
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 11(4)"
     },
     {
       "universite": "Tobb Etü Üniversitesi",
@@ -2112,7 +2622,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Tokat Gaziosmanpaşa Üniversitesi",
@@ -2124,10 +2637,13 @@
         "16.07.2026",
         "31.03.2026"
       ],
-      "docentDil": "60 puan",
+      "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 5",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 5"
     },
     {
       "universite": "Toros Üniversitesi",
@@ -2139,7 +2655,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Trabzon Üniversitesi",
@@ -2151,7 +2670,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Trakya Üniversitesi",
@@ -2163,7 +2685,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Türk Hava Kurumu Üniversitesi",
@@ -2175,7 +2700,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Türk-Alman Üniversitesi",
@@ -2187,7 +2715,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Ufuk Üniversitesi",
@@ -2199,7 +2730,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Uşak Üniversitesi",
@@ -2211,7 +2745,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Üsküdar Üniversitesi",
@@ -2223,7 +2760,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Van Yüzüncü Yıl Üniversitesi",
@@ -2237,7 +2777,10 @@
       "docentDil": "Koşullu — sayfaya bakın",
       "docentDilMadde": "Madde 7(4)(b)",
       "drOgrDil": "60 puan",
-      "drOgrDilMadde": "Madde 7(2)(c)"
+      "drOgrDilMadde": "Madde 7(2)(c)",
+      "profesorBolumu": true,
+      "profesorDil": "Koşullu — sayfaya bakın",
+      "profesorDilMadde": "Madde 7(5)(c)"
     },
     {
       "universite": "Yalova Üniversitesi",
@@ -2249,7 +2792,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Yeditepe Üniversitesi",
@@ -2261,7 +2807,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Yıldız Teknik Üniversitesi",
@@ -2273,7 +2822,10 @@
       "docentDil": null,
       "docentDilMadde": null,
       "drOgrDil": null,
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": null,
+      "profesorDil": null,
+      "profesorDilMadde": null
     },
     {
       "universite": "Yozgat Bozok Üniversitesi",
@@ -2285,7 +2837,10 @@
       "docentDil": "Eşik belirtilmemiş",
       "docentDilMadde": "Madde 11(1)",
       "drOgrDil": "Metinde yok",
-      "drOgrDilMadde": null
+      "drOgrDilMadde": null,
+      "profesorBolumu": true,
+      "profesorDil": "Eşik belirtilmemiş",
+      "profesorDilMadde": "Madde 9(1)"
     },
     {
       "universite": "Zonguldak Bülent Ecevit Üniversitesi",
@@ -2299,7 +2854,10 @@
       "docentDil": "Metinde yok",
       "docentDilMadde": null,
       "drOgrDil": "Koşullu — sayfaya bakın",
-      "drOgrDilMadde": "Madde 8(1)"
+      "drOgrDilMadde": "Madde 8(1)",
+      "profesorBolumu": true,
+      "profesorDil": "Metinde yok",
+      "profesorDilMadde": null
     }
   ]
 }

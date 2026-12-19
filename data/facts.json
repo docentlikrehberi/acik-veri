@@ -291,6 +291,60 @@
       "donem": "2026 Mart Dönemi",
       "kaynak": "https://www.uak.gov.tr/documents/documents/69d6056d87925.pdf",
       "sayfa": "/donem/2026-mart"
+    },
+    {
+      "id": "donem-2025-ekim-basvuru-baslangic",
+      "cumle": "2025 Ekim Dönemi: doçentlik başvurularının başlangıç tarihi 19 Ekim 2025.",
+      "deger": "2025-10-19",
+      "birim": "tarih",
+      "donem": "2025 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69089c461afac.pdf",
+      "sayfa": "/donem/2025-ekim"
+    },
+    {
+      "id": "donem-2025-ekim-basvuru-bitis",
+      "cumle": "2025 Ekim Dönemi: doçentlik başvurularının bitiş tarihi 31 Ekim 2025.",
+      "deger": "2025-10-31",
+      "birim": "tarih",
+      "donem": "2025 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69089c461afac.pdf",
+      "sayfa": "/donem/2025-ekim"
+    },
+    {
+      "id": "donem-2025-ekim-ucret",
+      "cumle": "2025 Ekim Dönemi: doçentlik başvuru ücreti 6.670,20 TL.",
+      "deger": "6.670,20 TL",
+      "birim": "TL",
+      "donem": "2025 Ekim Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/69089c461afac.pdf",
+      "sayfa": "/donem/2025-ekim"
+    },
+    {
+      "id": "donem-2025-mart-basvuru-baslangic",
+      "cumle": "2025 Mart Dönemi: doçentlik başvurularının başlangıç tarihi 19 Mart 2025.",
+      "deger": "2025-03-19",
+      "birim": "tarih",
+      "donem": "2025 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/68833f08eae85.pdf",
+      "sayfa": "/donem/2025-mart"
+    },
+    {
+      "id": "donem-2025-mart-basvuru-bitis",
+      "cumle": "2025 Mart Dönemi: doçentlik başvurularının bitiş tarihi 28 Mart 2025.",
+      "deger": "2025-03-28",
+      "birim": "tarih",
+      "donem": "2025 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/68833f08eae85.pdf",
+      "sayfa": "/donem/2025-mart"
+    },
+    {
+      "id": "donem-2025-mart-ucret",
+      "cumle": "2025 Mart Dönemi: doçentlik başvuru ücreti 5.771,57 TL.",
+      "deger": "5.771,57 TL",
+      "birim": "TL",
+      "donem": "2025 Mart Dönemi",
+      "kaynak": "https://www.uak.gov.tr/documents/documents/68833f08eae85.pdf",
+      "sayfa": "/donem/2025-mart"
     }
   ]
 }

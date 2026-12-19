@@ -43,7 +43,7 @@ Doçentlik başvurusunun sayısal kurallarını (asgari puanlar, üst sınırlar
 
 ## Üniversite atama kriterleri dizini
 
-YÖK listesindeki 181 üniversite için tür, resmî belge adresi, sitede özet olup olmadığı, belge tarihleri ve doçent ile dr. öğretim üyesi yabancı dil hücresi. Dil hücresi yalnız tek ve koşulsuz eşikte sayı taşır; diğerlerinde "Koşullu — sayfaya bakın" yazar.
+YÖK listesindeki 181 üniversite için tür, resmî belge adresi, sitede özet olup olmadığı, belge tarihleri, profesör bölümünün varlığı ve profesör, doçent ile dr. öğretim üyesi yabancı dil hücresi. Dil hücresi yalnız tek ve koşulsuz eşikte sayı taşır; diğerlerinde "Koşullu — sayfaya bakın" yazar.
 
 - Biçim: JSON ve CSV (UTF-8, BOM’lu)
 - Güncelleme: Sitedeki üniversite sayfalarından ve YÖK listesinin okunmuş sürümünden üretilir; yeni üniversite eklenince ya da liste güncellenince değişir. Çıktıda listenin okunma tarihi yazar.
@@ -54,7 +54,8 @@ YÖK listesindeki 181 üniversite için tür, resmî belge adresi, sitede özet 
   - `sitedeOzet`: Sitede bu üniversitenin atama kriterleri özeti var mı.
   - `sitedeSayfa`: Özet sayfasının mutlak adresi; özet yoksa boş.
   - `belgeTarihleri`: Belge notunda geçen tarihler (GG.AA.YYYY); kabul ve yürürlük ayrımı yapılmaz.
-  - `docentDil, drOgrDil`: Dil hücresi (dizin sayfasındaki kuralla aynı).
+  - `docentDil, drOgrDil, profesorDil`: Dil hücresi (dizin sayfasındaki kuralla aynı).
+  - `profesorBolumu`: Sitedeki özette profesör kadrosu için ek koşullar bölümü var mı; özet yoksa boş.
 
 ## Sağlık Bilimleri bilim alanları ve ÜAK kodları
 
